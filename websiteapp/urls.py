@@ -3,6 +3,7 @@ from websiteapp.views import *
 
 urlpatterns = [
     path('', index_html),
-    path('about-html/', about_html),
-    path('contact-html/', contact_html)
+    path('about/', about_html),
+    path('contact/', contact_html),
+    path('elements/', elements_html),
 ]

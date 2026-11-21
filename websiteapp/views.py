@@ -13,3 +13,7 @@ def about_html(request):
 def contact_html(request):
     return render(request , 'website/contact.html')
 
+def elements_html(request):
+    return render(request , 'website/elements.html')
+
+
