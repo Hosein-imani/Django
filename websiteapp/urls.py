@@ -1,9 +1,11 @@
 from django.urls import path
 from websiteapp.views import *
 
+app_name = 'websiteapp'
+
 urlpatterns = [
-    path('', index_html),
-    path('about/', about_html),
-    path('contact/', contact_html),
-    path('elements/', elements_html),
+    path('', index_html , name='index'),
+    path('about', about_html , name='about'),
+    path('contact', contact_html , name='contact'),
+    path('elements', elements_html , name='elements' ),
 ]
