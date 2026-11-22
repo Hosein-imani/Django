@@ -7,5 +7,5 @@ urlpatterns = [
     path('', index_html , name='index'),
     path('about', about_html , name='about'),
     path('contact', contact_html , name='contact'),
-    path('elements', elements_html , name='elements' ),
+    path('elements/', elements_html , name='elements'),
 ]

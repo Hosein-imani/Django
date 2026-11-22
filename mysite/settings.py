@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'websiteapp.apps.WebsiteappConfig'
+    'websiteapp.apps.WebsiteappConfig',
+    'blog.apps.BlogConfig',
 ]
 
 MIDDLEWARE = [
