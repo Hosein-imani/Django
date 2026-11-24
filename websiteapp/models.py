@@ -10,3 +10,10 @@ class Contact(models.Model):
     message = models.TextField()
     created_date = models.DateTimeField(auto_now_add=True)
     update_date = models.DateTimeField(auto_now=True)
+
+    # دستوراتی که به صورت عمومی منتشر بشن چه تو اکسپورت و ایمپورت 
+    class meta:
+        ordering = ['-created_date']
+
+    def __str__ (self):
+        return f"ID: ({self.id})"
