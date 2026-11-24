@@ -11,5 +11,5 @@ class PostAdmin(admin.ModelAdmin):
     list_display = ["id", "title", "counted_view" , "status" , "created_date" , "published_date"]
     list_filter = ('status' , "counted_view")
     search_fields = ['title' , 'content']
-    ordering = ['-created_date']
+    # ordering = ['-created_date']
     
