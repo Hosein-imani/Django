@@ -7,18 +7,7 @@
 </head>
 <body>
     
-    
-    {{ posts }} 
+    {{post.title}}
 
-    {% for post in posts %}
-
-
-            {% if post.status == 1 %}
-                <p> {{post.title}} </p>
-            {% endif %}
-            
-    {% endfor %}
-
-    
 </body>
 </html>
