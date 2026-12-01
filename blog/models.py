@@ -31,3 +31,7 @@ class Post(models.Model):
 
     def __str__ (self):
         return f"ID: ({self.id}) | Title: {self.title}"
+
+# ازمایشی برای تست خلاصه کردن محتوای پست در صفحه 
+    # def snippets (self):
+    #     return self.content[:100] + "...."
