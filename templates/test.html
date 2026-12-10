@@ -13,7 +13,7 @@
 
     {% for post in totalposts  %}
     
-   <P> {{post}} </P>
+   <P> {{post.content|snippet:50 }} </P>
 
     {%endfor%}
 </P>
