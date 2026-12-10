@@ -9,13 +9,12 @@
 </head>
 <body>
     
-<P> test : {% posts as totalposts  %}
+<P> test : 
 
-    {% for post in totalposts  %}
-    
-   <P> {{post.content|snippet:50 }} </P>
 
-    {%endfor%}
+   <P> {% popularposts %} </P>
+
+
 </P>
 
 </body>
