@@ -1,14 +1,20 @@
 from django.shortcuts import render , get_object_or_404
-from blog.models import Post , Category
+from blog.models import Post , Category , User
 
 # Create your views here.
 
 
-def blog_view(request , cat_name = None):
+def blog_view(request , **kwargs ):
     posts = Post.objects.filter(status=1)
-    if cat_name:
-        posts = posts.filter(category__name = cat_name)
+
+    if kwargs.get('author_name') is not None :
+        posts = posts.filter(author__username = kwargs['author_name'])
+
+    if kwargs.get('cat_name') is not None :
+        posts = posts.filter(category__name = kwargs['cat_name'])
+
     context = {'posts':posts}
+    
     return render(request , 'blog/blog-home.html' , context)
 
 def blog_single(request , pid):
@@ -26,3 +32,5 @@ def test(request):
 #     posts = posts.filter(category__name = cat_name) 
 #     context = {'posts':posts}
 #     return render(request , 'blog/blog-home.html' , context)
+
+
