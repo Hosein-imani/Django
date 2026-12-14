@@ -93,7 +93,7 @@
 									<ul class="tags">
 										{% for category in post.category.all %}
 											<li>
-												<a href="#">{{ category.name }}</a>{% if not forloop.last %}, {% endif %}
+												<a href="{% url 'blog:category' cat_name=category.name %}">{{ category.name }}</a>{% if not forloop.last %}, {% endif %}
 											</li>
 										{% endfor %}
 									</ul>
