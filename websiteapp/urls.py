@@ -8,4 +8,5 @@ urlpatterns = [
     path('about', about_html , name='about'),
     path('contact', contact_html , name='contact'),
     path('elements/', elements_html , name='elements'),
+    path( 'test/' , test , name='test'),
 ]

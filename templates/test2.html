@@ -1,0 +1,7 @@
+<form  action="{% url 'websiteapp:test' %}" method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="name" placeholder="Enter your name">
+
+    <button type="submit">Submit</button>
+</form>
