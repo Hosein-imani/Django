@@ -2,7 +2,7 @@ from django.shortcuts import render
 from django.http import HttpResponse
 from django.http import HttpResponseRedirect
 from websiteapp.models import Contact
-from websiteapp.forms import NameForm
+from websiteapp.forms import NameForm , Contactform
 
 # Create your views here.
 
@@ -25,17 +25,13 @@ def elements_html(request):
 
 def test(request):
     if request.method == "POST":
-        form = NameForm(request.POST)
+        form = Contactform(request.POST)
         if form.is_valid():
-            name = form.cleaned_data["name"]
-            subject = form.cleaned_data["subject"]
-            message = form.cleaned_data["message"]
-            contact_email = form.cleaned_data["contact_email"]
-            print(name , subject , message , contact_email )
+            form.save()
             return HttpResponse("/thanks/")
     else:
-            form = NameForm()
-            
+            form = Contactform()
+
     context = {"form": form}
     return render(request, "test2.html", context)
 
