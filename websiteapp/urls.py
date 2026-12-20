@@ -9,4 +9,5 @@ urlpatterns = [
     path('contact', contact_view , name='contact'),
     path('elements/', elements_html , name='elements'),
     path( 'test/' , test , name='test'),
+    path( 'newsletter/' , newsletter , name='newsletter' )
 ]

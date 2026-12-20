@@ -1,5 +1,5 @@
 from django import forms
-from websiteapp.models import Contact
+from websiteapp.models import Contact , Newsletter
 from django.forms import ModelForm
 
 class NameForm(forms.Form):
@@ -13,3 +13,10 @@ class Contactform(ModelForm):
     class Meta:
         model = Contact
         fields = ["name", "subject", "email" ,"message" ]
+
+
+class NewsletterForm(ModelForm):
+
+    class Meta:
+        model = Newsletter
+        fields = [ "email" ]

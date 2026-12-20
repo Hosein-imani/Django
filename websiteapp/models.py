@@ -11,6 +11,13 @@ class Contact(models.Model):
     created_date = models.DateTimeField(auto_now_add=True)
     update_date = models.DateTimeField(auto_now=True)
 
+class Newsletter(models.Model):
+
+    email =models.EmailField()
+    created_date = models.DateTimeField(auto_now_add=True)
+
+
+
     # دستوراتی که به صورت عمومی منتشر بشن چه تو اکسپورت و ایمپورت 
     class meta:
         ordering = ['-created_date']

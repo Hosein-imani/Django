@@ -2,7 +2,7 @@ from django.shortcuts import render
 from django.http import HttpResponse
 from django.http import HttpResponseRedirect
 from websiteapp.models import Contact
-from websiteapp.forms import NameForm , Contactform
+from websiteapp.forms import NameForm , Contactform , NewsletterForm
 
 # Create your views here.
 
@@ -23,6 +23,18 @@ def contact_view(request):
             return HttpResponseRedirect("/")
     else:
             form = Contactform()
+
+    context = {"form": form}  
+    return render(request, "website/contact.html" , context )
+
+def newsletter(request):
+    if request.method == "POST":
+        form = NewsletterForm(request.POST)
+        if form.is_valid():
+            form.save()
+            return HttpResponseRedirect("/")
+    else:
+            form = NewsletterForm()
 
     context = {"form": form}  
     return render(request, "website/contact.html" , context )
